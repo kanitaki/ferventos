@@ -7,7 +7,7 @@ description: This is my personal OS image.
 
 # the base image to build on top of (FROM) and the version tag to use
 base-image: ghcr.io/ublue-os/silverblue-main
-image-version: 42 # latest is also supported if you want new updates ASAP
+image-version: 44 # latest is also supported if you want new updates ASAP
 
 # module configuration, executed in order
 # you can include multiple instances of the same module
@@ -25,6 +25,39 @@ modules:
       packages:
         - micro
         - starship
+        # labwc window manager and related packages
+        - labwc
+        - labwc-session
+        - labwc-tweaks
+        - labwc-menu-generator
+        - swaybg
+        - swaylock
+        - waybar
+        - mako
+        - fuzzel
+        - bemenu
+        - alacritty
+        - xdg-desktop-portal-wlr
+        - jq
+        # labwc companion tools (referenced from autostart, menus, keybinds)
+        - rofi
+        - wlogout
+        - swayidle
+        - wl-clipboard
+        - cliphist
+        - mate-polkit
+        - kanshi
+        # system utilities used in configs
+        - flatpak
+        - pcmanfm
+        - pavucontrol
+        - network-manager-applet
+        - nwg-look
+        - wdisplays
+        - power-profiles-daemon
+        - pulseaudio-utils
+        # fonts
+        - jetbrains-mono-fonts
     remove:
       packages:
         # example: removing firefox (in favor of the flatpak)
